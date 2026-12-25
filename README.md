@@ -1,65 +1,66 @@
-# PLDS-project-2
-**Status:** In Progress — Lebanese University, Programming Languages for Data Science (2026–2027)  
-**Instructor:** Dr. Hussein Hazimeh  
-**Track:** Project 2 — Single Multimodal LLM Pipeline  
+# Lebanese Singers on Instagram: Analysis with One LLM
 
-A modular Python pipeline that scrapes public Arabic/Lebanese social media data via Apify and analyses three modalities—text, images, and speech—using a single multimodal LLM, structured JSON validation, OOP/dataclasses, and reproducible CLI outputs.
+Course project for Programming Languages for Data Science, Lebanese University
+(2026–2027). Instructor: Dr. Hussein Hazimeh. Project 2: single multimodal LLM.
 
 ## Team
 
-* **Batul Hamka**
-* **Laya Majdalany**
-* **Zahraa Hamieh**
+- Name:Batul hamka  role:Repository Lead & Text Modality (Comments Scraping&Cleaning)
+- Name:laya majdalany  role:Audio Modality (Speech Data Scraping & Organisation 
+- Name:Zahraa hamieh role:Visual  Modality (Image Data Scraping & Organisation)
 
-*(All team members contribute code via Git and track progress in the shared Notion workspace.)*
+## Status
 
-## Pipeline Overview
+| Part | State |
+|---|---|
+| Comment scraping and cleaning | Done |
+| Sentiment and named entities | Done |
+| Image analysis | Not started |
+| Speech transcription | Not started |
 
-### 1. Data Acquisition (Apify)
-* Programmatic scraping using `apify-client`.
-* Target minimums: 500+ comments (`data/comments.csv`), 10+ images with at least 3 distinct objects each (`data/images/`), and 5+ Arabic audio tracks of 30s–5min (`data/audio/`).
-* Text cleaning (empty/duplicate rows, URLs, emoji-only comments, Arabic normalisation) and username anonymisation (`user_001`, ...).
+## Data
 
-### 2. Multimodal LLM Client (`src/llm/`)
-* Implements an `LLMClient` class with `analyze_text()`, `analyze_image()`, and `transcribe_audio()`.
-* Uses `temperature=0`, retries for rate limits and errors, disk caching for responses, and token/cost logging.
-* Uses one task-specific prompt per modality requesting strict JSON (stored in `prompts/` and documented in the Notion model log).
-* Validates every response (e.g., `pydantic`) and reports the number of invalid responses.
+Public comments from 9 Instagram posts about Lebanese singers, collected with
+the Apify actor `laptime/instagram-comments-scraper`. 1,800 comments were
+collected and 562 remained after cleaning. Usernames are anonymised.
 
-### 3. Text Analysis (Sentiment + NER)
-* Batches several comments per request to classify sentiment (`positive` / `negative` / `neutral` with confidence scores) and extract Arabic Named Entities (`PER`, `LOC`, `ORG`).
-* Saves results to `outputs/text_results.csv` using the same schema as Project 1.
+## Setup
 
-### 4. Image Analysis (Objects + Python OOP)
-* Extracts exactly 3 objects per image with 3 attributes in Python (`color`, `size`, `position`) alongside confidence and bounding box.
-* Validates JSON responses and converts detections into subclasses of a `@dataclass` base class `DetectedObject` with `__repr__` and `to_dict()`.
-* Exports `outputs/image_objects.json` and annotated images to `outputs/annotated/`.
+    pip install -r requirements.txt
 
-### 5. Speech-to-Text (Verbatim Transcription)
-* Requests verbatim Arabic transcriptions via the multimodal LLM and saves UTF-8 files (`outputs/transcripts/<track_id>.txt`).
-* Logs metadata (`track_id`, `duration_s`, `detected_language`, `model_size`, `processing_time_s`) to `outputs/transcripts.csv`.
+Create a `.env` file (never commit it):
 
-## Project Structure
+    APIFY_TOKEN=your_token
+    GEMINI_API_KEY=your_key
+    PER_POST=200
 
-```text
-plds-arabic-media-pipeline/
-├── README.md
-├── requirements.txt
-├── .env.example
-├── run_pipeline.py
-├── data/
-│   ├── comments.csv
-│   ├── images/
-│   └── audio/
-├── prompts/
-├── src/
-│   ├── scraping/
-│   └── llm/
-├── outputs/
-│   ├── text_results.csv
-│   ├── image_objects.json
-│   ├── annotated/
-│   ├── transcripts/
-│   ├── tables/
-│   └── figures/
-└── report/
+## Run
+
+Run from the project folder. The first command calls Apify, costs credit and
+replaces the raw data.
+
+    python src/scraping/comments_scraper.py
+    python src/scraping/clean_comments.py
+    python src/text/analyze_comments.py
+
+## Method
+
+- Cleaning removes URLs, empty, duplicate and emoji-only comments, and
+  normalises Arabic text.
+- `gemini-3.5-flash-lite` (temperature 0) labels 25 comments per request.
+  Responses are validated with pydantic and cached on disk.
+
+## Outputs
+
+- `outputs/text_results.csv`: sentiment, score and entities for each comment
+- `outputs/figures/sentiment.png`: sentiment distribution
+- `outputs/tables/top_entities.csv`: most frequent entities per type
+
+## Limitations
+
+- `sentiment_score` is the model's own estimate, not a measured probability.
+- Sarcasm, and insults mixed with praise or hearts, can be labelled wrongly.
+
+## AI assistance
+
+The code and this README were prepared with help from Claude (Anthropic).
