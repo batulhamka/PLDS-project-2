@@ -1,1 +1,4 @@
 .env
+data/comments_raw.csv
+.cache/
+__pycache__/
