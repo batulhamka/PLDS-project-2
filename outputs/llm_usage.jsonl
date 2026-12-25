@@ -1,0 +1,10 @@
+{"task": "speech", "file": "track_001.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 870, "output_tokens": 44, "total_tokens": 914}
+{"task": "speech", "file": "track_002.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 928, "output_tokens": 61, "total_tokens": 989}
+{"task": "speech", "file": "track_003.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 1319, "output_tokens": 72, "total_tokens": 1391}
+{"task": "speech", "file": "track_004.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 962, "output_tokens": 62, "total_tokens": 1024}
+{"task": "speech", "file": "track_005.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 1829, "output_tokens": 122, "total_tokens": 1951}
+{"task": "speech", "file": "track_001.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 2370, "output_tokens": 464, "total_tokens": 2834}
+{"task": "speech", "file": "track_002.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 2222, "output_tokens": 353, "total_tokens": 2575}
+{"task": "speech", "file": "track_003.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 2370, "output_tokens": 350, "total_tokens": 2720}
+{"task": "speech", "file": "track_004.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 2145, "output_tokens": 422, "total_tokens": 2567}
+{"task": "speech", "file": "track_005.wav", "model": "gemini-3.5-flash-lite", "input_tokens": 2369, "output_tokens": 422, "total_tokens": 2791}

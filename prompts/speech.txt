@@ -1,0 +1,9 @@
+Transcribe the speech in this audio verbatim.
+Rules:
+- Write exactly what is said, in the original language and script. Arabic speech in Arabic script.
+- Keep Lebanese dialect words as spoken. Do not convert to Modern Standard Arabic.
+- Keep French or English words in Latin script.
+- Do not translate, summarise or correct anything.
+- Write [inaudible] for parts you cannot understand. Do not guess.
+- Ignore music and background noise.
+detected_language is the main language as an ISO code (ar, en, fr).
