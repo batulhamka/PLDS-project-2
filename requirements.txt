@@ -4,6 +4,5 @@ yt-dlp[default]
 google-genai
 pydantic
 python-dotenv
-apify-client
 pandas 
-
+pillow
