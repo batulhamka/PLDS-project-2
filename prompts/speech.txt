@@ -7,3 +7,4 @@ Rules:
 - Write [inaudible] for parts you cannot understand. Do not guess.
 - Ignore music and background noise.
 detected_language is the main language as an ISO code (ar, en, fr).
+The speakers use Arabic dialects. Listen carefully and write every word, including names.
