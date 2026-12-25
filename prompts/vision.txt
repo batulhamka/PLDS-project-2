@@ -1,0 +1,10 @@
+Look at the image and choose exactly three clearly visible, distinct objects.
+Prefer three different kinds of objects. Do not invent anything.
+For each object give:
+- label: one English singular noun, lowercase (e.g. "car", "tree", "person")
+- confidence: your confidence between 0 and 1
+- box_2d: the bounding box as [ymin, xmin, ymax, xmax], scaled 0 to 1000
+- color: the dominant color of the object, one English word
+- size: area of the box relative to the image: "small" (under 10%), "medium" (10% to 30%) or "large" (over 30%)
+- position: horizontal position of the box center: "left", "center" or "right" third of the image
+Return JSON only.

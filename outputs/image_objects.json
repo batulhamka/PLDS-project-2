@@ -1,0 +1,587 @@
+[
+  {
+    "image_id": "img_002",
+    "file": "img_002.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1163,
+          557,
+          2120,
+          3809
+        ],
+        "color": "gold",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "planet",
+        "confidence": 0.97,
+        "bbox": [
+          2699,
+          365,
+          3276,
+          1217
+        ],
+        "color": "blue",
+        "size": "medium",
+        "position": "right"
+      },
+      {
+        "label": "star",
+        "confidence": 0.95,
+        "bbox": [
+          164,
+          3342,
+          3129,
+          4088
+        ],
+        "color": "yellow",
+        "size": "large",
+        "position": "center"
+      }
+    ]
+  },
+  {
+    "image_id": "img_005",
+    "file": "img_005.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          581,
+          1475,
+          1263,
+          3748
+        ],
+        "color": "white",
+        "size": "medium",
+        "position": "left"
+      },
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1170,
+          868,
+          1938,
+          3928
+        ],
+        "color": "green",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1994,
+          934,
+          2796,
+          3772
+        ],
+        "color": "brown",
+        "size": "large",
+        "position": "right"
+      }
+    ]
+  },
+  {
+    "image_id": "img_007",
+    "file": "img_007.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.98,
+        "bbox": [
+          897,
+          598,
+          2187,
+          3990
+        ],
+        "color": "beige",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "microphone",
+        "confidence": 0.95,
+        "bbox": [
+          915,
+          745,
+          1376,
+          1049
+        ],
+        "color": "black",
+        "size": "small",
+        "position": "left"
+      },
+      {
+        "label": "music stand",
+        "confidence": 0.92,
+        "bbox": [
+          2169,
+          1917,
+          2728,
+          2875
+        ],
+        "color": "black",
+        "size": "small",
+        "position": "right"
+      }
+    ]
+  },
+  {
+    "image_id": "img_008",
+    "file": "img_008.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          160,
+          0,
+          1911,
+          4051
+        ],
+        "color": "black",
+        "size": "large",
+        "position": "left"
+      },
+      {
+        "label": "microphone",
+        "confidence": 0.95,
+        "bbox": [
+          1834,
+          2310,
+          2264,
+          3424
+        ],
+        "color": "black",
+        "size": "small",
+        "position": "center"
+      },
+      {
+        "label": "dress",
+        "confidence": 0.98,
+        "bbox": [
+          633,
+          1507,
+          3060,
+          4096
+        ],
+        "color": "grey",
+        "size": "large",
+        "position": "center"
+      }
+    ]
+  },
+  {
+    "image_id": "img_011",
+    "file": "img_011.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.98,
+        "bbox": [
+          43,
+          1839,
+          1293,
+          3293
+        ],
+        "color": "purple",
+        "size": "medium",
+        "position": "left"
+      },
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1220,
+          1548,
+          1730,
+          3310
+        ],
+        "color": "green",
+        "size": "medium",
+        "position": "center"
+      },
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          2089,
+          1692,
+          2921,
+          3277
+        ],
+        "color": "purple",
+        "size": "medium",
+        "position": "right"
+      }
+    ]
+  },
+  {
+    "image_id": "img_012",
+    "file": "img_012.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.98,
+        "bbox": [
+          0,
+          352,
+          2445,
+          4063
+        ],
+        "color": "gold",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "microphone",
+        "confidence": 0.95,
+        "bbox": [
+          2021,
+          1028,
+          2218,
+          1561
+        ],
+        "color": "grey",
+        "size": "small",
+        "position": "right"
+      },
+      {
+        "label": "crowd",
+        "confidence": 0.89,
+        "bbox": [
+          0,
+          1368,
+          3072,
+          2929
+        ],
+        "color": "black",
+        "size": "large",
+        "position": "center"
+      }
+    ]
+  },
+  {
+    "image_id": "img_015",
+    "file": "img_015.jpg",
+    "objects": [
+      {
+        "label": "woman",
+        "confidence": 0.98,
+        "bbox": [
+          574,
+          307,
+          2160,
+          4018
+        ],
+        "color": "gold",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "microphone",
+        "confidence": 0.93,
+        "bbox": [
+          1926,
+          766,
+          2236,
+          1249
+        ],
+        "color": "black",
+        "size": "small",
+        "position": "center"
+      },
+      {
+        "label": "keyboard",
+        "confidence": 0.81,
+        "bbox": [
+          728,
+          1888,
+          986,
+          2056
+        ],
+        "color": "red",
+        "size": "small",
+        "position": "left"
+      }
+    ]
+  },
+  {
+    "image_id": "img_017",
+    "file": "img_017.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1263,
+          209,
+          2829,
+          3834
+        ],
+        "color": "black",
+        "size": "large",
+        "position": "right"
+      },
+      {
+        "label": "person",
+        "confidence": 0.92,
+        "bbox": [
+          811,
+          950,
+          1465,
+          2613
+        ],
+        "color": "black",
+        "size": "medium",
+        "position": "left"
+      },
+      {
+        "label": "mirror",
+        "confidence": 0.85,
+        "bbox": [
+          280,
+          745,
+          694,
+          1704
+        ],
+        "color": "black",
+        "size": "small",
+        "position": "left"
+      }
+    ]
+  },
+  {
+    "image_id": "img_020",
+    "file": "img_020.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.95,
+        "bbox": [
+          1292,
+          594,
+          2232,
+          2985
+        ],
+        "color": "brown",
+        "size": "large",
+        "position": "right"
+      },
+      {
+        "label": "person",
+        "confidence": 0.92,
+        "bbox": [
+          621,
+          1140,
+          1386,
+          2979
+        ],
+        "color": "pink",
+        "size": "medium",
+        "position": "center"
+      },
+      {
+        "label": "person",
+        "confidence": 0.94,
+        "bbox": [
+          781,
+          702,
+          1289,
+          1431
+        ],
+        "color": "black",
+        "size": "medium",
+        "position": "center"
+      }
+    ]
+  },
+  {
+    "image_id": "img_034",
+    "file": "img_034.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.98,
+        "bbox": [
+          0,
+          963,
+          3072,
+          4096
+        ],
+        "color": "brown",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "person",
+        "confidence": 0.95,
+        "bbox": [
+          2129,
+          1487,
+          2743,
+          2662
+        ],
+        "color": "brown",
+        "size": "small",
+        "position": "right"
+      },
+      {
+        "label": "seat",
+        "confidence": 0.92,
+        "bbox": [
+          0,
+          1257,
+          350,
+          2716
+        ],
+        "color": "orange",
+        "size": "medium",
+        "position": "left"
+      }
+    ]
+  },
+  {
+    "image_id": "img_035",
+    "file": "img_035.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          919,
+          256,
+          1781,
+          1569
+        ],
+        "color": "black",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "candle",
+        "confidence": 0.98,
+        "bbox": [
+          587,
+          3061,
+          1084,
+          3657
+        ],
+        "color": "brown",
+        "size": "small",
+        "position": "center"
+      },
+      {
+        "label": "wineglass",
+        "confidence": 0.94,
+        "bbox": [
+          2140,
+          2202,
+          2511,
+          3244
+        ],
+        "color": "transparent",
+        "size": "small",
+        "position": "right"
+      }
+    ]
+  },
+  {
+    "image_id": "img_036",
+    "file": "img_036.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          187,
+          1839,
+          673,
+          3441
+        ],
+        "color": "beige",
+        "size": "medium",
+        "position": "left"
+      },
+      {
+        "label": "tree",
+        "confidence": 0.99,
+        "bbox": [
+          2009,
+          745,
+          3069,
+          3588
+        ],
+        "color": "green",
+        "size": "large",
+        "position": "right"
+      },
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          2286,
+          1561,
+          3063,
+          4071
+        ],
+        "color": "red",
+        "size": "medium",
+        "position": "right"
+      }
+    ]
+  },
+  {
+    "image_id": "img_038",
+    "file": "img_038.jpg",
+    "objects": [
+      {
+        "label": "person",
+        "confidence": 0.99,
+        "bbox": [
+          1005,
+          549,
+          1763,
+          2363
+        ],
+        "color": "black",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "bowl",
+        "confidence": 0.94,
+        "bbox": [
+          1481,
+          2494,
+          2445,
+          3334
+        ],
+        "color": "red",
+        "size": "medium",
+        "position": "center"
+      },
+      {
+        "label": "bread",
+        "confidence": 0.97,
+        "bbox": [
+          0,
+          3084,
+          1444,
+          3666
+        ],
+        "color": "brown",
+        "size": "medium",
+        "position": "left"
+      }
+    ]
+  }
+]
