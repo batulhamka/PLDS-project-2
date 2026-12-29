@@ -1,43 +1,16 @@
-# PLDS Project 2 - Single Multimodal LLM Pipeline
+# PLDS Project 2 – Single Multimodal LLM Pipeline
 
 ## Project Overview
 
-This project uses a single multimodal Large Language Model (LLM) pipeline to analyse Arabic/Lebanese singers social media content through three tasks:
+This project explores the use of a multimodal Large Language Model (LLM) to analyse social media content related to Arab-Lebanese singers.
 
-1. **Text analysis:** Sentiment analysis and Named Entity Recognition (NER) on comments.
-2. **Image analysis:** Object detection and object attribute extraction.
+The project focuses on three tasks:
+
+1. **Text analysis:** Sentiment analysis and Named Entity Recognition (NER) on social media comments.
+2. **Image analysis:** Object identification and extraction of object attributes from images.
 3. **Audio analysis:** Speech-to-text transcription of audio tracks.
 
-## Project Structure
-
-```text
-PLDS-project-2/
-├── data/
-│   ├── comments.csv
-│   ├── comments_raw.csv
-│   ├── images/
-│   └── audio/
-├── outputs/
-│   ├── annotated/
-│   ├── figures/
-│   ├── tables/
-│   ├── transcripts/
-│   ├── image_objects.json
-│   ├── text_results.csv
-│   └── llm_usage.jsonl
-├── prompts/
-│   ├── text_analysis.txt
-│   ├── vision.txt
-│   └── speech.txt
-├── src/
-│   ├── llm/
-│   ├── scraping/
-│   ├── speech/
-│   ├── text/
-│   └── vision/
-├── README.md
-└── requirements.txt
-```
+Google Gemini is used as the model for the three analysis tasks.
 
 ## Technologies
 
@@ -48,144 +21,119 @@ PLDS-project-2/
 - Matplotlib
 - Pillow
 - Apify
+- yt-dlp
+- Requests
+- python-dotenv
+
+## Project Structure
+
+```text
+PLDS-project-2/
+│
+├── data/
+│   ├── comments.csv
+│   ├── comments_raw.csv
+│   ├── images/
+│   └── audio/
+│
+├── outputs/
+│   ├── annotated/
+│   ├── figures/
+│   ├── tables/
+│   ├── transcripts/
+│   ├── image_objects.json
+│   ├── text_results.csv
+│   └── llm_usage.jsonl
+│
+├── prompts/
+│   ├── text_analysis.txt
+│   ├── vision.txt
+│   └── speech.txt
+│
+├── src/
+│   ├── llm/
+│   ├── scraping/
+│   ├── speech/
+│   ├── text/
+│   └── vision/
+│
+├── .env.example
+├── .gitignore
+├── README.md
+├── requirements.txt
+└── run_pipeline.py
+```
 
 ## Installation
 
-Install the required packages:
+Clone the repository:
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/batulhamka/PLDS-project-2.git
+cd PLDS-project-2
 ```
 
-Create a `.env` file in the project root:
+Install the dependencies:
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+## Configuration
+
+Create a `.env` file in the root directory of the project.
+
+Add the following variables:
 
 ```env
-GEMINI_API_KEY=your_api_key
-GEMINI_MODEL=your_model_name
+GEMINI_API_KEY=your_gemini_api_key
+GEMINI_MODEL=gemini-3.5-flash-lite
 APIFY_TOKEN=your_apify_token
 ```
 
-Never commit `.env` or API keys to GitHub.
+Replace the example values with your own credentials.
 
-## 1. Text Analysis
+**Security note:** Do not commit or publish your `.env` file or API keys. The repository includes `.env.example` as a configuration template.
 
-The text pipeline performs sentiment analysis and Named Entity Recognition (NER) on the collected comments.
+## Running the Pipeline
 
-Input:
-- `data/comments.csv`
+From the project root directory, run:
 
-Prompt:
+```bash
+python run_pipeline.py
+```
+
+The main script executes the three analysis stages sequentially:
+
+1. Text analysis of the collected comments.
+2. Image analysis of the collected images.
+3. Audio transcription of the collected audio tracks.
+
+Each stage uses its corresponding prompt stored in the `prompts/` directory.
+
+## Inputs and Outputs
+
+| Task | Input | Main outputs |
+|---|---|---|
+| Text analysis | `data/comments.csv` | `outputs/text_results.csv` and analysis figures |
+| Image analysis | `data/images/` | `outputs/image_objects.json` and annotated images |
+| Audio transcription | `data/audio/` | Transcripts and usage logs |
+
+## Prompts
+
+The task-specific prompts are stored in:
+
 - `prompts/text_analysis.txt`
-
-Run a small test:
-
-```bash
-python src/text/analyze_comments.py --limit 20
-```
-
-Run the full analysis:
-
-```bash
-python src/text/analyze_comments.py
-```
-
-Outputs:
-- `outputs/text_results.csv`
-- `outputs/figures/sentiment.png`
-- `outputs/tables/top_entities.csv`
-
-## 2. Image Analysis
-
-The vision pipeline analyses images and extracts detected objects and their attributes, including color, size, and position.
-
-Input:
-- `data/images/`
-
-Prompt:
 - `prompts/vision.txt`
-
-Run:
-
-```bash
-python -m src.vision.analyse_images
-```
-
-Outputs:
-- `outputs/image_objects.json`
-- `outputs/annotated/`
-
-## 3. Audio Transcription
-
-The audio pipeline transcribes WAV files using Gemini.
-
-Input:
-- `data/audio/`
-
-Prompt:
 - `prompts/speech.txt`
 
-Run:
-
-```bash
-python -m src.speech.transcriber
-```
-
-Outputs:
-- `outputs/transcripts/`
-- `outputs/transcripts/transcripts.csv`
-- `outputs/llm_usage.jsonl`
-
-The transcription component includes retries, response validation, and disk caching.
-
-## Environment Variables
-
-The project uses the following environment variables:
-
-- `GEMINI_API_KEY`: Gemini API key.
-- `GEMINI_MODEL`: Gemini model name.
-- `APIFY_TOKEN`: Apify API token for data collection.
-
-Store credentials in `.env`, and do not upload them to GitHub.
-
-## AI Assistance
-
-AI tools were used to assist with parts of the development process. Their use and contributions are documented in the project materials.
 ## Data Collection
 
-### 1. Collect Instagram Comments
+The `src/scraping/` directory contains scripts used for collecting and preparing comments, images, and audio data. Data collection is separate from the main analysis pipeline.
 
-Add Instagram post or Reel URLs to `data/post_urls.txt`, one URL per line.
+The analysis pipeline uses the datasets stored in the `data/` directory. Running the pipeline does not require collecting the data again if the required input files are already present.
 
-Run:
+## Repository
 
-```bash
-python src/scraping/comments_scraper.py
-python src/scraping/clean_comments.py
-```
-
-The scripts save the raw comments to `data/comments_raw.csv` and cleaned comments to `data/comments.csv`.
-
-### 2. Collect Images
-
-Run:
-
-```bash
-python src/scraping/image_scraper.py
-```
-
-The script collects images from the Instagram profile configured in the script and saves them in `data/images/`. Image information is saved in `data/images_metadata.csv`.
-
-### 3. Collect Audio
-
-Add the Instagram usernames or profile inputs expected by the scraper to `data/reel_links.txt`, one per line.
-
-Run:
-
-```bash
-python -m src.scraping.from_links
-python -m src.scraping.download_audio
-```
-
-The first script creates `data/video_urls.txt`. The second downloads eligible audio and saves WAV files in `data/audio/`.
-
-**Note:** The scraping scripts require a valid `APIFY_TOKEN` in your `.env` file.
+GitHub repository:  
+https://github.com/batulhamka/PLDS-project-2

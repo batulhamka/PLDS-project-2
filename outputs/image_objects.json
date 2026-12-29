@@ -5,23 +5,23 @@
     "objects": [
       {
         "label": "person",
-        "confidence": 0.99,
+        "confidence": 0.98,
         "bbox": [
-          1163,
+          1170,
           557,
-          2120,
+          2116,
           3809
         ],
-        "color": "gold",
+        "color": "yellow",
         "size": "large",
         "position": "center"
       },
       {
         "label": "planet",
-        "confidence": 0.97,
+        "confidence": 0.95,
         "bbox": [
-          2699,
-          365,
+          2693,
+          254,
           3276,
           1217
         ],
@@ -31,15 +31,15 @@
       },
       {
         "label": "star",
-        "confidence": 0.95,
+        "confidence": 0.91,
         "bbox": [
-          164,
-          3342,
+          151,
+          3322,
           3129,
-          4088
+          4096
         ],
-        "color": "yellow",
-        "size": "large",
+        "color": "gold",
+        "size": "medium",
         "position": "center"
       }
     ]
@@ -52,10 +52,10 @@
         "label": "person",
         "confidence": 0.99,
         "bbox": [
-          581,
-          1475,
-          1263,
-          3748
+          593,
+          1487,
+          1266,
+          3731
         ],
         "color": "white",
         "size": "medium",
@@ -66,11 +66,11 @@
         "confidence": 0.99,
         "bbox": [
           1170,
-          868,
-          1938,
+          889,
+          1960,
           3928
         ],
-        "color": "green",
+        "color": "black",
         "size": "large",
         "position": "center"
       },
@@ -78,10 +78,10 @@
         "label": "person",
         "confidence": 0.99,
         "bbox": [
-          1994,
+          1985,
           934,
           2796,
-          3772
+          3748
         ],
         "color": "brown",
         "size": "large",
@@ -97,10 +97,10 @@
         "label": "person",
         "confidence": 0.98,
         "bbox": [
-          897,
+          891,
           598,
           2187,
-          3990
+          3969
         ],
         "color": "beige",
         "size": "large",
@@ -110,10 +110,10 @@
         "label": "microphone",
         "confidence": 0.95,
         "bbox": [
-          915,
-          745,
+          903,
+          737,
           1376,
-          1049
+          1044
         ],
         "color": "black",
         "size": "small",
@@ -121,12 +121,12 @@
       },
       {
         "label": "music stand",
-        "confidence": 0.92,
+        "confidence": 0.82,
         "bbox": [
           2169,
           1917,
-          2728,
-          2875
+          2611,
+          2195
         ],
         "color": "black",
         "size": "small",
@@ -139,23 +139,10 @@
     "file": "img_008.jpg",
     "objects": [
       {
-        "label": "person",
-        "confidence": 0.99,
-        "bbox": [
-          160,
-          0,
-          1911,
-          4051
-        ],
-        "color": "black",
-        "size": "large",
-        "position": "left"
-      },
-      {
         "label": "microphone",
-        "confidence": 0.95,
+        "confidence": 0.96,
         "bbox": [
-          1834,
+          1852,
           2310,
           2264,
           3424
@@ -166,14 +153,27 @@
       },
       {
         "label": "dress",
-        "confidence": 0.98,
+        "confidence": 0.95,
         "bbox": [
-          633,
-          1507,
-          3060,
+          624,
+          1524,
+          3063,
           4096
         ],
-        "color": "grey",
+        "color": "silver",
+        "size": "large",
+        "position": "center"
+      },
+      {
+        "label": "person",
+        "confidence": 0.98,
+        "bbox": [
+          636,
+          176,
+          3063,
+          4096
+        ],
+        "color": "beige",
         "size": "large",
         "position": "center"
       }
@@ -187,9 +187,9 @@
         "label": "person",
         "confidence": 0.98,
         "bbox": [
-          43,
-          1839,
-          1293,
+          74,
+          1831,
+          1290,
           3293
         ],
         "color": "purple",
@@ -202,8 +202,8 @@
         "bbox": [
           1220,
           1548,
-          1730,
-          3310
+          1742,
+          3322
         ],
         "color": "green",
         "size": "medium",
@@ -211,12 +211,12 @@
       },
       {
         "label": "person",
-        "confidence": 0.99,
+        "confidence": 0.98,
         "bbox": [
-          2089,
-          1692,
+          2098,
+          1679,
           2921,
-          3277
+          3260
         ],
         "color": "purple",
         "size": "medium",
@@ -233,8 +233,8 @@
         "confidence": 0.98,
         "bbox": [
           0,
-          352,
-          2445,
+          336,
+          2455,
           4063
         ],
         "color": "gold",
@@ -245,23 +245,23 @@
         "label": "microphone",
         "confidence": 0.95,
         "bbox": [
-          2021,
+          2012,
           1028,
           2218,
-          1561
+          1540
         ],
-        "color": "grey",
+        "color": "black",
         "size": "small",
-        "position": "right"
+        "position": "center"
       },
       {
         "label": "crowd",
-        "confidence": 0.89,
+        "confidence": 0.92,
         "bbox": [
           0,
-          1368,
+          1360,
           3072,
-          2929
+          2916
         ],
         "color": "black",
         "size": "large",
@@ -279,8 +279,8 @@
         "bbox": [
           574,
           307,
-          2160,
-          4018
+          2153,
+          4022
         ],
         "color": "gold",
         "size": "large",
@@ -288,11 +288,11 @@
       },
       {
         "label": "microphone",
-        "confidence": 0.93,
+        "confidence": 0.95,
         "bbox": [
           1926,
-          766,
-          2236,
+          770,
+          2246,
           1249
         ],
         "color": "black",
@@ -300,16 +300,16 @@
         "position": "center"
       },
       {
-        "label": "keyboard",
-        "confidence": 0.81,
+        "label": "person",
+        "confidence": 0.93,
         "bbox": [
-          728,
-          1888,
-          986,
-          2056
+          144,
+          1114,
+          891,
+          2490
         ],
-        "color": "red",
-        "size": "small",
+        "color": "black",
+        "size": "medium",
         "position": "left"
       }
     ]
@@ -322,10 +322,10 @@
         "label": "person",
         "confidence": 0.99,
         "bbox": [
-          1263,
-          209,
-          2829,
-          3834
+          1349,
+          152,
+          2811,
+          4014
         ],
         "color": "black",
         "size": "large",
@@ -333,25 +333,25 @@
       },
       {
         "label": "person",
-        "confidence": 0.92,
+        "confidence": 0.98,
         "bbox": [
-          811,
-          950,
-          1465,
-          2613
+          826,
+          954,
+          1475,
+          2662
         ],
         "color": "black",
         "size": "medium",
-        "position": "left"
+        "position": "center"
       },
       {
         "label": "mirror",
-        "confidence": 0.85,
+        "confidence": 0.95,
         "bbox": [
-          280,
-          745,
-          694,
-          1704
+          283,
+          766,
+          697,
+          1401
         ],
         "color": "black",
         "size": "small",
@@ -365,11 +365,11 @@
     "objects": [
       {
         "label": "person",
-        "confidence": 0.95,
+        "confidence": 0.96,
         "bbox": [
           1292,
           594,
-          2232,
+          2234,
           2985
         ],
         "color": "brown",
@@ -377,26 +377,26 @@
         "position": "right"
       },
       {
-        "label": "person",
-        "confidence": 0.92,
+        "label": "tree",
+        "confidence": 0.95,
         "bbox": [
-          621,
-          1140,
-          1386,
-          2979
+          0,
+          384,
+          554,
+          1560
         ],
-        "color": "pink",
-        "size": "medium",
-        "position": "center"
+        "color": "white",
+        "size": "large",
+        "position": "left"
       },
       {
         "label": "person",
-        "confidence": 0.94,
+        "confidence": 0.98,
         "bbox": [
-          781,
+          788,
           702,
-          1289,
-          1431
+          1280,
+          1407
         ],
         "color": "black",
         "size": "medium",
@@ -425,27 +425,27 @@
         "label": "person",
         "confidence": 0.95,
         "bbox": [
-          2129,
+          2144,
           1487,
           2743,
-          2662
+          2687
         ],
         "color": "brown",
         "size": "small",
         "position": "right"
       },
       {
-        "label": "seat",
-        "confidence": 0.92,
+        "label": "seatbelt",
+        "confidence": 0.9,
         "bbox": [
-          0,
-          1257,
-          350,
-          2716
+          986,
+          1991,
+          2749,
+          3441
         ],
-        "color": "orange",
+        "color": "grey",
         "size": "medium",
-        "position": "left"
+        "position": "center"
       }
     ]
   },
@@ -457,10 +457,10 @@
         "label": "person",
         "confidence": 0.99,
         "bbox": [
-          919,
+          875,
           256,
           1781,
-          1569
+          1935
         ],
         "color": "black",
         "size": "large",
@@ -468,29 +468,29 @@
       },
       {
         "label": "candle",
-        "confidence": 0.98,
+        "confidence": 0.96,
         "bbox": [
-          587,
-          3061,
-          1084,
-          3657
+          1095,
+          1711,
+          1325,
+          2059
         ],
-        "color": "brown",
+        "color": "yellow",
         "size": "small",
         "position": "center"
       },
       {
-        "label": "wineglass",
-        "confidence": 0.94,
+        "label": "glass",
+        "confidence": 0.97,
         "bbox": [
-          2140,
-          2202,
-          2511,
-          3244
+          436,
+          1507,
+          623,
+          2099
         ],
         "color": "transparent",
         "size": "small",
-        "position": "right"
+        "position": "left"
       }
     ]
   },
@@ -500,41 +500,41 @@
     "objects": [
       {
         "label": "person",
-        "confidence": 0.99,
+        "confidence": 0.98,
         "bbox": [
-          187,
-          1839,
-          673,
-          3441
+          2258,
+          1556,
+          3060,
+          4088
         ],
-        "color": "beige",
-        "size": "medium",
-        "position": "left"
-      },
-      {
-        "label": "tree",
-        "confidence": 0.99,
-        "bbox": [
-          2009,
-          745,
-          3069,
-          3588
-        ],
-        "color": "green",
+        "color": "red",
         "size": "large",
         "position": "right"
       },
       {
         "label": "person",
-        "confidence": 0.99,
+        "confidence": 0.98,
         "bbox": [
-          2286,
-          1561,
-          3063,
-          4071
+          190,
+          1835,
+          670,
+          3441
         ],
-        "color": "red",
-        "size": "medium",
+        "color": "beige",
+        "size": "large",
+        "position": "left"
+      },
+      {
+        "label": "tree",
+        "confidence": 0.92,
+        "bbox": [
+          1997,
+          750,
+          3072,
+          3596
+        ],
+        "color": "green",
+        "size": "large",
         "position": "right"
       }
     ]
@@ -545,38 +545,38 @@
     "objects": [
       {
         "label": "person",
-        "confidence": 0.99,
+        "confidence": 0.98,
         "bbox": [
-          1005,
-          549,
-          1763,
-          2363
+          992,
+          557,
+          1773,
+          2384
         ],
         "color": "black",
-        "size": "large",
-        "position": "center"
-      },
-      {
-        "label": "bowl",
-        "confidence": 0.94,
-        "bbox": [
-          1481,
-          2494,
-          2445,
-          3334
-        ],
-        "color": "red",
         "size": "medium",
         "position": "center"
       },
       {
-        "label": "bread",
-        "confidence": 0.97,
+        "label": "bowl",
+        "confidence": 0.95,
         "bbox": [
-          0,
-          3084,
-          1444,
-          3666
+          1447,
+          2486,
+          2448,
+          3363
+        ],
+        "color": "red",
+        "size": "small",
+        "position": "center"
+      },
+      {
+        "label": "bread",
+        "confidence": 0.94,
+        "bbox": [
+          12,
+          2720,
+          1459,
+          3678
         ],
         "color": "brown",
         "size": "medium",

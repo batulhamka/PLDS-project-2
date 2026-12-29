@@ -1,6 +1,6 @@
 ﻿track_id,duration_s,detected_language,model_size,processing_time_s
-track_001,65.6,ar,gemini-3.5-flash-lite,29.61
-track_002,39.6,ar,gemini-3.5-flash-lite,16.45
-track_003,38.2,ar,gemini-3.5-flash-lite,7.79
-track_004,44.5,ar,gemini-3.5-flash-lite,11.97
-track_005,49.1,ar,gemini-3.5-flash-lite,20.14
+track_001,65.6,ar,gemini-3.5-flash-lite,2.56
+track_002,39.6,ar,gemini-3.5-flash-lite,3.38
+track_003,38.2,ar,gemini-3.5-flash-lite,1.61
+track_004,44.5,ar,gemini-3.5-flash-lite,4.75
+track_005,49.1,ar,gemini-3.5-flash-lite,2.2

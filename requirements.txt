@@ -1,8 +1,9 @@
-
 apify-client
 yt-dlp[default]
 google-genai
 pydantic
 python-dotenv
-pandas 
+pandas
 pillow
+matplotlib
+requests
